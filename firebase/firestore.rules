@@ -1,0 +1,153 @@
+rules_version = '2';
+
+// HomeBite Firestore security rules.
+// Roles: customer (everyone), seller (owns a business doc), admin (users/{uid}.roles contains 'admin').
+// Orders are created only by the `placeOrder` Cloud Function, so stock and prices can't be tampered with.
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function signedIn() { return request.auth != null; }
+    function uid() { return request.auth.uid; }
+    function isAdmin() {
+      return signedIn()
+        && exists(/databases/$(database)/documents/users/$(uid()))
+        && 'admin' in get(/databases/$(database)/documents/users/$(uid())).data.roles;
+    }
+    function businessOf(id) { return get(/databases/$(database)/documents/businesses/$(id)); }
+    function ownsBusiness(id) { return signedIn() && businessOf(id).data.ownerId == uid(); }
+    function changed() { return request.resource.data.diff(resource.data).affectedKeys(); }
+    function untouched(fields) { return !changed().hasAny(fields); }
+    function onlyTouches(fields) { return changed().hasOnly(fields); }
+
+    // ---------- users ----------
+    match /users/{userId} {
+      allow read: if signedIn() && (uid() == userId || isAdmin());
+      allow create: if signedIn() && uid() == userId && request.resource.data.roles == ['customer'];
+      // Users can't give themselves roles.
+      allow update: if signedIn() && uid() == userId && untouched(['roles', 'id', 'createdAt']);
+      allow update, delete: if isAdmin();
+    }
+
+    // ---------- public catalog ----------
+    match /categories/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /promotions/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    match /settings/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // ---------- businesses ----------
+    match /businesses/{bizId} {
+      allow read: if resource.data.status == 'approved'
+        || (signedIn() && resource.data.ownerId == uid())
+        || isAdmin();
+
+      // One kitchen per account, always starts pending with zero counters.
+      allow create: if signedIn()
+        && bizId == 'b-' + uid()
+        && request.resource.data.ownerId == uid()
+        && request.resource.data.status == 'pending'
+        && request.resource.data.reviewCount == 0
+        && request.resource.data.ordersCount == 0;
+
+      // Business rule 1: owners edit their own kitchen, but never its status,
+      // rating or counters (except re-submitting after a rejection).
+      allow update: if signedIn()
+        && resource.data.ownerId == uid()
+        && untouched(['ownerId', 'rating', 'reviewCount', 'ordersCount', 'createdAt'])
+        && (untouched(['status', 'rejectionReason'])
+            || (resource.data.status == 'rejected' && request.resource.data.status == 'pending'));
+
+      // Business rule 9: admins approve / reject / suspend.
+      allow update, delete: if isAdmin();
+    }
+
+    // ---------- products ----------
+    match /products/{productId} {
+      allow read: if true;
+      allow create: if ownsBusiness(request.resource.data.businessId)
+        && !request.resource.data.keys().hasAny(['rating', 'reviewCount', 'soldCount']);
+      allow update: if ownsBusiness(resource.data.businessId)
+        && request.resource.data.businessId == resource.data.businessId
+        && untouched(['rating', 'reviewCount', 'soldCount']);
+      allow delete: if ownsBusiness(resource.data.businessId);
+      allow write: if isAdmin();
+    }
+
+    // ---------- orders ----------
+    function validNext(from, to) {
+      return (from == 'pending' && to in ['accepted', 'cancelled'])
+        || (from == 'accepted' && to in ['preparing', 'cancelled'])
+        || (from == 'preparing' && to in ['readyForPickup', 'cancelled'])
+        || (from == 'readyForPickup' && to in ['onTheWay', 'cancelled'])
+        || (from == 'onTheWay' && to in ['delivered', 'cancelled']);
+    }
+    function statusFields() { return ['status', 'statusHistory', 'updatedAt', 'cancelReason', 'cancelledBy']; }
+
+    match /orders/{orderId} {
+      // Customer details are visible only to the customer, the owning kitchen and admins.
+      allow read: if signedIn()
+        && (resource.data.customerId == uid() || resource.data.businessOwnerId == uid() || isAdmin());
+
+      allow create: if false; // placeOrder Cloud Function only
+
+      // Business rule 2: only the owning kitchen moves its orders, one step at a time.
+      allow update: if signedIn()
+        && resource.data.businessOwnerId == uid()
+        && onlyTouches(statusFields())
+        && validNext(resource.data.status, request.resource.data.status);
+
+      // Customers can cancel while the order is still pending.
+      allow update: if signedIn()
+        && resource.data.customerId == uid()
+        && resource.data.status == 'pending'
+        && request.resource.data.status == 'cancelled'
+        && onlyTouches(statusFields());
+
+      allow delete: if false;
+    }
+
+    // ---------- reviews ----------
+    match /reviews/{reviewId} {
+      allow read: if true;
+      // One review per delivered order; the review id is the order id.
+      allow create: if signedIn()
+        && reviewId == request.resource.data.orderId
+        && request.resource.data.customerId == uid()
+        && get(/databases/$(database)/documents/orders/$(reviewId)).data.customerId == uid()
+        && get(/databases/$(database)/documents/orders/$(reviewId)).data.status == 'delivered'
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5;
+      allow delete: if isAdmin();
+    }
+
+    // ---------- personal data ----------
+    match /addresses/{addressId} {
+      allow read, delete: if signedIn() && resource.data.userId == uid();
+      allow create: if signedIn() && request.resource.data.userId == uid();
+      allow update: if signedIn() && resource.data.userId == uid() && request.resource.data.userId == uid();
+    }
+
+    match /favorites/{userId} {
+      allow read, write: if signedIn() && uid() == userId;
+    }
+
+    match /notifications/{id} {
+      allow read: if signedIn() && resource.data.userId == uid();
+      allow update: if signedIn() && resource.data.userId == uid() && onlyTouches(['read']);
+      allow create, delete: if false; // written by Cloud Functions
+    }
+
+    // Server-only (order number counter etc.)
+    match /counters/{id} {
+      allow read, write: if false;
+    }
+  }
+}

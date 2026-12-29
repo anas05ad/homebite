@@ -1,0 +1,23 @@
+rules_version = '2';
+
+// Uploads live at {folder}/{uid}/{file}. Verification documents (IDs,
+// health certificates) are readable only by their owner and admins.
+service firebase.storage {
+  match /b/{bucket}/o {
+    function isAdmin() {
+      return request.auth != null
+        && 'admin' in firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data.roles;
+    }
+
+    match /{folder}/{userId}/{fileName} {
+      allow read: if folder != 'verification'
+        || (request.auth != null && (request.auth.uid == userId || isAdmin()));
+
+      allow write: if request.auth != null
+        && request.auth.uid == userId
+        && folder in ['avatars', 'businesses', 'products', 'verification']
+        && request.resource.size < 8 * 1024 * 1024
+        && request.resource.contentType.matches('image/.*');
+    }
+  }
+}

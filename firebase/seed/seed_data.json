@@ -1,0 +1,2775 @@
+{
+  "categories": [
+    {
+      "id": "c-home",
+      "name": "طبخات بيتية",
+      "image": "assets/images/food/stew.jpg",
+      "order": 0
+    },
+    {
+      "id": "c-mansaf",
+      "name": "منسف ومناسف",
+      "image": "assets/images/food/mansaf.jpg",
+      "order": 1
+    },
+    {
+      "id": "c-maqluba",
+      "name": "مقلوبة ومحاشي",
+      "image": "assets/images/food/maqluba.jpg",
+      "order": 2
+    },
+    {
+      "id": "c-popular",
+      "name": "أكلات شعبية",
+      "image": "assets/images/food/shishbarak.jpg",
+      "order": 3
+    },
+    {
+      "id": "c-pastry",
+      "name": "معجنات ومخبوزات",
+      "image": "assets/images/food/croissant.jpg",
+      "order": 4
+    },
+    {
+      "id": "c-sweets",
+      "name": "حلويات بيتية",
+      "image": "assets/images/food/baklava.jpg",
+      "order": 5
+    },
+    {
+      "id": "c-cakes",
+      "name": "كيك وتورتات",
+      "image": "assets/images/food/chocolate_cake.jpg",
+      "order": 6
+    },
+    {
+      "id": "c-healthy",
+      "name": "مأكولات صحية",
+      "image": "assets/images/food/healthy_bowl.jpg",
+      "order": 7
+    },
+    {
+      "id": "c-mouneh",
+      "name": "مونة ومواد غذائية منزلية",
+      "image": "assets/images/food/olive_oil.jpg",
+      "order": 8
+    }
+  ],
+  "businesses": [
+    {
+      "id": "b-umkhaled",
+      "ownerId": "u-umkhaled",
+      "name": "مطبخ أم خالد",
+      "tagline": "طبخات بيتية على أصولها",
+      "description": "من مطبخ بيتنا بخلدا، بنطبخ كل يوم طبخة طازة بنفس الطعم اللي تعودتوا عليه عند الأهل. كل شي بنعمله بإيدينا وبمكونات بلدية.",
+      "logo": "assets/images/food/maqluba.jpg",
+      "cover": "assets/images/food/stew.jpg",
+      "categoryIds": [
+        "c-home",
+        "c-maqluba",
+        "c-popular"
+      ],
+      "cuisineTags": [
+        "أردني",
+        "طبخ بيتي"
+      ],
+      "area": "خلدا",
+      "lat": 31.9946,
+      "lng": 35.841,
+      "deliveryAreas": [
+        "خلدا",
+        "تلاع العلي",
+        "الجبيهة",
+        "دابوق",
+        "الرابية",
+        "الصويفية"
+      ],
+      "prepMinutes": 50,
+      "minOrderFils": 4000,
+      "deliveryFeeFils": null,
+      "rating": 4.8,
+      "reviewCount": 214,
+      "ordersCount": 860,
+      "phone": "+962791111111",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-07-22T12:09:44.044840"
+    },
+    {
+      "id": "b-umahmad",
+      "ownerId": "seed-umahmad",
+      "name": "سفرة أم أحمد",
+      "tagline": "مناسف وولائم بيتية",
+      "description": "منسف بلدي بالجميد الكركي ولحمة بلدية طازة. بنجهّز مناسف للعزايم والمناسبات من صحن فردي لحد السدر العائلي.",
+      "logo": "assets/images/food/mansaf.jpg",
+      "cover": "assets/images/food/mansaf.jpg",
+      "categoryIds": [
+        "c-mansaf",
+        "c-home"
+      ],
+      "cuisineTags": [
+        "أردني",
+        "ولائم"
+      ],
+      "area": "طبربور",
+      "lat": 32.0055,
+      "lng": 35.9399,
+      "deliveryAreas": [
+        "طبربور",
+        "ماركا",
+        "جبل الحسين",
+        "شفا بدران",
+        "الشميساني",
+        "الزرقاء",
+        "خلدا",
+        "الجبيهة"
+      ],
+      "prepMinutes": 90,
+      "minOrderFils": 6000,
+      "deliveryFeeFils": 2000,
+      "rating": 4.9,
+      "reviewCount": 341,
+      "ordersCount": 1210,
+      "phone": "+962792222222",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-sitalkol",
+      "ownerId": "seed-sitalkol",
+      "name": "معجنات ست الكل",
+      "tagline": "معجنات ومخبوزات من الفرن لبابك",
+      "description": "فطاير، كرواسون، بيتزا وخبز بيتي طازة كل صبح. عجينتنا بتتخمّر عالطريقة القديمة وبنخبزها بالطلب.",
+      "logo": "assets/images/food/croissant.jpg",
+      "cover": "assets/images/food/pastries.jpg",
+      "categoryIds": [
+        "c-pastry",
+        "c-popular"
+      ],
+      "cuisineTags": [
+        "مخبوزات",
+        "فطور"
+      ],
+      "area": "الجبيهة",
+      "lat": 32.023,
+      "lng": 35.862,
+      "deliveryAreas": [
+        "الجبيهة",
+        "تلاع العلي",
+        "خلدا",
+        "شفا بدران",
+        "الرابية",
+        "الشميساني"
+      ],
+      "prepMinutes": 35,
+      "minOrderFils": 3000,
+      "deliveryFeeFils": null,
+      "rating": 4.7,
+      "reviewCount": 188,
+      "ordersCount": 640,
+      "phone": "+962793333333",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-lama",
+      "ownerId": "seed-lama",
+      "name": "حلويات بيت لمى",
+      "tagline": "حلويات شرقية وغربية بيتية",
+      "description": "بقلاوة بالسمنة البلدية، مهلبية، براونيز وتيراميسو. كل شي بنعمله بكميات صغيرة عشان يضل طازة.",
+      "logo": "assets/images/food/baklava.jpg",
+      "cover": "assets/images/food/muhallabia.jpg",
+      "categoryIds": [
+        "c-sweets",
+        "c-cakes"
+      ],
+      "cuisineTags": [
+        "حلويات شرقية",
+        "حلويات غربية"
+      ],
+      "area": "عبدون",
+      "lat": 31.948,
+      "lng": 35.88,
+      "deliveryAreas": [
+        "عبدون",
+        "الصويفية",
+        "الرابية",
+        "الشميساني",
+        "دابوق",
+        "خلدا",
+        "جبل الحسين"
+      ],
+      "prepMinutes": 40,
+      "minOrderFils": 3500,
+      "deliveryFeeFils": null,
+      "rating": 4.8,
+      "reviewCount": 156,
+      "ordersCount": 520,
+      "phone": "+962794444444",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-sara",
+      "ownerId": "seed-sara",
+      "name": "كيكات سارة",
+      "tagline": "كيك وتورتات حسب الطلب",
+      "description": "كيكات أعياد ميلاد ومناسبات، كب كيك ودونات. بنصمم الكيكة متل ما بدك وبنوصلها بأمان لباب البيت.",
+      "logo": "assets/images/food/chocolate_cake.jpg",
+      "cover": "assets/images/food/layer_cake.jpg",
+      "categoryIds": [
+        "c-cakes",
+        "c-sweets"
+      ],
+      "cuisineTags": [
+        "كيك",
+        "مناسبات"
+      ],
+      "area": "دابوق",
+      "lat": 31.994,
+      "lng": 35.813,
+      "deliveryAreas": [
+        "دابوق",
+        "خلدا",
+        "عبدون",
+        "الصويفية",
+        "تلاع العلي",
+        "الجبيهة",
+        "الرابية"
+      ],
+      "prepMinutes": 120,
+      "minOrderFils": 5000,
+      "deliveryFeeFils": 2500,
+      "rating": 4.9,
+      "reviewCount": 97,
+      "ordersCount": 310,
+      "phone": "+962795555555",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-reem",
+      "ownerId": "seed-reem",
+      "name": "مطبخ ريم الصحي",
+      "tagline": "أكل صحي وطيب",
+      "description": "وجبات متوازنة وقليلة الدهون، بولات وسلطات طازة، مناسبة للدايت بدون ما تتنازل عن الطعم.",
+      "logo": "assets/images/food/healthy_bowl.jpg",
+      "cover": "assets/images/food/salad.jpg",
+      "categoryIds": [
+        "c-healthy"
+      ],
+      "cuisineTags": [
+        "صحي",
+        "نباتي"
+      ],
+      "area": "الصويفية",
+      "lat": 31.958,
+      "lng": 35.864,
+      "deliveryAreas": [
+        "الصويفية",
+        "عبدون",
+        "الرابية",
+        "دابوق",
+        "خلدا",
+        "الشميساني"
+      ],
+      "prepMinutes": 30,
+      "minOrderFils": 3500,
+      "deliveryFeeFils": null,
+      "rating": 4.6,
+      "reviewCount": 73,
+      "ordersCount": 280,
+      "phone": "+962796666666",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-mouneh",
+      "ownerId": "seed-mouneh",
+      "name": "مونة الدار",
+      "tagline": "مونة بلدية من خير البلد",
+      "description": "زيت زيتون من معاصر عجلون، زعتر بلدي، لبنة مكعزلة، مكدوس ومربيات بيتية. مونة متل مونة الستات زمان.",
+      "logo": "assets/images/food/olive_oil.jpg",
+      "cover": "assets/images/food/pantry.jpg",
+      "categoryIds": [
+        "c-mouneh"
+      ],
+      "cuisineTags": [
+        "مونة",
+        "بلدي"
+      ],
+      "area": "شفا بدران",
+      "lat": 32.05,
+      "lng": 35.9,
+      "deliveryAreas": [],
+      "prepMinutes": 60,
+      "minOrderFils": 5000,
+      "deliveryFeeFils": 2500,
+      "rating": 4.8,
+      "reviewCount": 129,
+      "ordersCount": 450,
+      "phone": "+962797777777",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-fatima",
+      "ownerId": "seed-fatima",
+      "name": "مطبخ الحجة فاطمة",
+      "tagline": "أكلات شعبية زي أكل ستّك",
+      "description": "شيشبرك، سمبوسك وفطور بيتي بإيد الحجة. بنطبخ بالطلب وبكميات محدودة كل يوم.",
+      "logo": "assets/images/food/shishbarak.jpg",
+      "cover": "assets/images/food/sambousek.jpg",
+      "categoryIds": [
+        "c-popular",
+        "c-home"
+      ],
+      "cuisineTags": [
+        "شعبي",
+        "شامي"
+      ],
+      "area": "جبل الحسين",
+      "lat": 31.969,
+      "lng": 35.915,
+      "deliveryAreas": [
+        "جبل الحسين",
+        "الشميساني",
+        "ماركا",
+        "طبربور",
+        "الرابية"
+      ],
+      "prepMinutes": 60,
+      "minOrderFils": 4000,
+      "deliveryFeeFils": null,
+      "rating": 4.7,
+      "reviewCount": 201,
+      "ordersCount": 700,
+      "phone": "+962798888888",
+      "isAcceptingOrders": false,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-abuabed",
+      "ownerId": "seed-abuabed",
+      "name": "مشاوي أبو العبد البيتية",
+      "tagline": "مشاوي عالفحم بتتبيلة البيت",
+      "description": "شيش طاووق وكباب ولحمة مشكلة متبلة بتتبيلة أبو العبد، مشوية عالفحم وبتوصلك سخنة.",
+      "logo": "assets/images/food/shish_tawook.jpg",
+      "cover": "assets/images/food/mixed_grill.jpg",
+      "categoryIds": [
+        "c-home",
+        "c-popular"
+      ],
+      "cuisineTags": [
+        "مشاوي",
+        "أردني"
+      ],
+      "area": "ماركا",
+      "lat": 31.985,
+      "lng": 35.99,
+      "deliveryAreas": [
+        "ماركا",
+        "طبربور",
+        "جبل الحسين",
+        "الشميساني",
+        "الزرقاء",
+        "شفا بدران"
+      ],
+      "prepMinutes": 45,
+      "minOrderFils": 5000,
+      "deliveryFeeFils": null,
+      "rating": 4.5,
+      "reviewCount": 88,
+      "ordersCount": 390,
+      "phone": "+962799999999",
+      "isAcceptingOrders": true,
+      "status": "approved",
+      "rejectionReason": null,
+      "verificationDocs": [],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-08-31T12:09:44.044840"
+    },
+    {
+      "id": "b-teta",
+      "ownerId": "seed-teta",
+      "name": "معمول تيتا",
+      "tagline": "معمول وكعك العيد",
+      "description": "معمول بالتمر والجوز والفستق بوصفة تيتا، وكعك بالسمسم للعيد والضيافة.",
+      "logo": "assets/images/food/cookies.jpg",
+      "cover": "assets/images/food/cookies.jpg",
+      "categoryIds": [
+        "c-sweets"
+      ],
+      "cuisineTags": [
+        "حلويات شرقية"
+      ],
+      "area": "السلط",
+      "lat": 32.039,
+      "lng": 35.727,
+      "deliveryAreas": [
+        "السلط",
+        "خلدا",
+        "دابوق"
+      ],
+      "prepMinutes": 60,
+      "minOrderFils": 5000,
+      "deliveryFeeFils": null,
+      "rating": 0.0,
+      "reviewCount": 0,
+      "ordersCount": 0,
+      "phone": "+962781234567",
+      "isAcceptingOrders": true,
+      "status": "pending",
+      "rejectionReason": null,
+      "verificationDocs": [
+        "هوية شخصية",
+        "شهادة خلو أمراض"
+      ],
+      "hours": [
+        {
+          "weekday": 6,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 7,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 1,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 2,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 3,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 4,
+          "isOpen": true,
+          "open": 540,
+          "close": 1410
+        },
+        {
+          "weekday": 5,
+          "isOpen": true,
+          "open": 780,
+          "close": 1410
+        }
+      ],
+      "createdAt": "2026-12-27T12:09:44.044840"
+    }
+  ],
+  "products": [
+    {
+      "id": "p-1",
+      "businessId": "b-umkhaled",
+      "businessName": "مطبخ أم خالد",
+      "name": "مقلوبة دجاج بيتية",
+      "description": "مقلوبة بيتية على أصولها، مع دجاج طازج وخضار وبنفس الطعم اللي بتحبه.",
+      "priceFils": 4500,
+      "image": "assets/images/food/maqluba.jpg",
+      "categoryId": "c-maqluba",
+      "unitLabel": "صحن فردي",
+      "tags": [
+        "مقلوبة",
+        "دجاج",
+        "أردني"
+      ],
+      "availableQty": 14,
+      "prepMinutes": 60,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-3-صحن فردي",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-صحن فردي-0",
+              "name": "صحن فردي",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-وسط (2-3 أشخاص)-1",
+              "name": "وسط (2-3 أشخاص)",
+              "priceDelta": 5000
+            },
+            {
+              "id": "ch-عائلي (5-6 أشخاص)-2",
+              "name": "عائلي (5-6 أشخاص)",
+              "priceDelta": 11500
+            }
+          ]
+        }
+      ],
+      "addons": [
+        {
+          "id": "a-لبن رايب",
+          "name": "لبن رايب",
+          "price": 750
+        },
+        {
+          "id": "a-سلطة عربية",
+          "name": "سلطة عربية",
+          "price": 1000
+        },
+        {
+          "id": "a-صنوبر ولوز محمّص",
+          "name": "صنوبر ولوز محمّص",
+          "price": 1500
+        }
+      ],
+      "rating": 4.9,
+      "reviewCount": 132,
+      "soldCount": 420,
+      "createdAt": "2026-09-21T12:09:44.044840"
+    },
+    {
+      "id": "p-2",
+      "businessId": "b-umkhaled",
+      "businessName": "مطبخ أم خالد",
+      "name": "مقلوبة زهرة وباذنجان",
+      "description": "رز متبل مع زهرة وباذنجان مقلي ولحمة مفرومة، وبتنقلب قدامك عالصينية.",
+      "priceFils": 4000,
+      "image": "assets/images/food/rice_veg.jpg",
+      "categoryId": "c-maqluba",
+      "unitLabel": "صحن فردي",
+      "tags": [
+        "مقلوبة",
+        "نباتي"
+      ],
+      "availableQty": 8,
+      "prepMinutes": 60,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-2-صحن فردي",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-صحن فردي-0",
+              "name": "صحن فردي",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-عائلي (5-6 أشخاص)-1",
+              "name": "عائلي (5-6 أشخاص)",
+              "priceDelta": 10000
+            }
+          ]
+        }
+      ],
+      "addons": [
+        {
+          "id": "a-لبن رايب",
+          "name": "لبن رايب",
+          "price": 750
+        },
+        {
+          "id": "a-سلطة عربية",
+          "name": "سلطة عربية",
+          "price": 1000
+        },
+        {
+          "id": "a-صنوبر ولوز محمّص",
+          "name": "صنوبر ولوز محمّص",
+          "price": 1500
+        }
+      ],
+      "rating": 4.8,
+      "reviewCount": 64,
+      "soldCount": 210,
+      "createdAt": "2026-09-22T12:09:44.044840"
+    },
+    {
+      "id": "p-3",
+      "businessId": "b-umkhaled",
+      "businessName": "مطبخ أم خالد",
+      "name": "بامية باللحمة مع رز",
+      "description": "بامية خضرا مطبوخة مع لحمة بلدية وصلصة بندورة وثوم وكزبرة، مع رز بالشعيرية.",
+      "priceFils": 5000,
+      "image": "assets/images/food/stew.jpg",
+      "categoryId": "c-home",
+      "unitLabel": "صحن",
+      "tags": [
+        "طبخة",
+        "لحمة"
+      ],
+      "availableQty": 10,
+      "prepMinutes": 45,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 51,
+      "soldCount": 180,
+      "createdAt": "2026-09-23T12:09:44.044840"
+    },
+    {
+      "id": "p-4",
+      "businessId": "b-umkhaled",
+      "businessName": "مطبخ أم خالد",
+      "name": "صينية دجاج محمّر بالفرن",
+      "description": "نص جاجة متبلة بالليمون والثوم والسماق، محمّرة بالفرن مع بطاطا.",
+      "priceFils": 6500,
+      "image": "assets/images/food/roast_chicken.jpg",
+      "categoryId": "c-home",
+      "unitLabel": "نص جاجة",
+      "tags": [
+        "دجاج",
+        "فرن"
+      ],
+      "availableQty": 6,
+      "prepMinutes": 50,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-2-نص جاجة",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-نص جاجة-0",
+              "name": "نص جاجة",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-جاجة كاملة-1",
+              "name": "جاجة كاملة",
+              "priceDelta": 5500
+            }
+          ]
+        }
+      ],
+      "addons": [
+        {
+          "id": "a-ثومية زيادة",
+          "name": "ثومية زيادة",
+          "price": 500
+        },
+        {
+          "id": "a-خبز طابون",
+          "name": "خبز طابون",
+          "price": 500
+        }
+      ],
+      "rating": 4.8,
+      "reviewCount": 77,
+      "soldCount": 240,
+      "createdAt": "2026-09-24T12:09:44.044840"
+    },
+    {
+      "id": "p-5",
+      "businessId": "b-umkhaled",
+      "businessName": "مطبخ أم خالد",
+      "name": "دجاج بالكاري والكريمة",
+      "description": "قطع دجاج بصلصة الكاري والكريمة مع رز بسمتي. وصفة البيت اللي بحبوها الولاد.",
+      "priceFils": 5500,
+      "image": "assets/images/food/curry.jpg",
+      "categoryId": "c-home",
+      "unitLabel": "صحن",
+      "tags": [
+        "دجاج"
+      ],
+      "availableQty": 0,
+      "prepMinutes": 40,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.6,
+      "reviewCount": 22,
+      "soldCount": 90,
+      "createdAt": "2026-09-25T12:09:44.044840"
+    },
+    {
+      "id": "p-6",
+      "businessId": "b-umahmad",
+      "businessName": "سفرة أم أحمد",
+      "name": "منسف بلدي بالجميد الكركي",
+      "description": "لحمة خروف بلدية مطبوخة بالجميد الكركي، عالشراك والرز، ومزيّن باللوز والصنوبر.",
+      "priceFils": 9000,
+      "image": "assets/images/food/mansaf.jpg",
+      "categoryId": "c-mansaf",
+      "unitLabel": "صحن فردي",
+      "tags": [
+        "منسف",
+        "لحمة",
+        "أردني"
+      ],
+      "availableQty": 20,
+      "prepMinutes": 120,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-3-صحن فردي",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-صحن فردي-0",
+              "name": "صحن فردي",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-منسف 3 أشخاص-1",
+              "name": "منسف 3 أشخاص",
+              "priceDelta": 16000
+            },
+            {
+              "id": "ch-سدر عائلي (8 أشخاص)-2",
+              "name": "سدر عائلي (8 أشخاص)",
+              "priceDelta": 52000
+            }
+          ]
+        }
+      ],
+      "addons": [
+        {
+          "id": "a-جميد إضافي",
+          "name": "جميد إضافي",
+          "price": 1500
+        },
+        {
+          "id": "a-شراك زيادة",
+          "name": "شراك زيادة",
+          "price": 500
+        },
+        {
+          "id": "a-لبن رايب",
+          "name": "لبن رايب",
+          "price": 750
+        }
+      ],
+      "rating": 4.9,
+      "reviewCount": 288,
+      "soldCount": 980,
+      "createdAt": "2026-09-26T12:09:44.044840"
+    },
+    {
+      "id": "p-7",
+      "businessId": "b-umahmad",
+      "businessName": "سفرة أم أحمد",
+      "name": "منسف دجاج",
+      "description": "نسخة أخف من المنسف، دجاج بلدي مطبوخ بالجميد مع رز أصفر ومكسرات.",
+      "priceFils": 6000,
+      "image": "assets/images/food/mansaf.jpg",
+      "categoryId": "c-mansaf",
+      "unitLabel": "صحن فردي",
+      "tags": [
+        "منسف",
+        "دجاج"
+      ],
+      "availableQty": 15,
+      "prepMinutes": 90,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-2-صحن فردي",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-صحن فردي-0",
+              "name": "صحن فردي",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-منسف 3 أشخاص-1",
+              "name": "منسف 3 أشخاص",
+              "priceDelta": 11000
+            }
+          ]
+        }
+      ],
+      "addons": [
+        {
+          "id": "a-جميد إضافي",
+          "name": "جميد إضافي",
+          "price": 1500
+        }
+      ],
+      "rating": 4.7,
+      "reviewCount": 96,
+      "soldCount": 410,
+      "createdAt": "2026-09-27T12:09:44.044840"
+    },
+    {
+      "id": "p-8",
+      "businessId": "b-umahmad",
+      "businessName": "سفرة أم أحمد",
+      "name": "رز بالخلطة مع لحمة",
+      "description": "رز بالبهارات واللحمة المفرومة والمكسرات، طبق العزايم الأساسي.",
+      "priceFils": 5500,
+      "image": "assets/images/food/rice_veg.jpg",
+      "categoryId": "c-home",
+      "unitLabel": "صحن",
+      "tags": [
+        "رز",
+        "ولائم"
+      ],
+      "availableQty": 12,
+      "prepMinutes": 60,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.6,
+      "reviewCount": 41,
+      "soldCount": 150,
+      "createdAt": "2026-09-28T12:09:44.044840"
+    },
+    {
+      "id": "p-9",
+      "businessId": "b-sitalkol",
+      "businessName": "معجنات ست الكل",
+      "name": "كرواسون زعتر وجبنة",
+      "description": "كرواسون بالزبدة محشي زعتر بلدي وجبنة عكاوي، طالع من الفرن سخن.",
+      "priceFils": 3000,
+      "image": "assets/images/food/croissant.jpg",
+      "categoryId": "c-pastry",
+      "unitLabel": "علبة 6 حبات",
+      "tags": [
+        "فطور",
+        "معجنات"
+      ],
+      "availableQty": 25,
+      "prepMinutes": 30,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-العدد-2-6 حبات",
+          "title": "العدد",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-6 حبات-0",
+              "name": "6 حبات",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-12 حبة-1",
+              "name": "12 حبة",
+              "priceDelta": 2700
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 70,
+      "soldCount": 380,
+      "createdAt": "2026-09-29T12:09:44.044840"
+    },
+    {
+      "id": "p-10",
+      "businessId": "b-sitalkol",
+      "businessName": "معجنات ست الكل",
+      "name": "معجنات مشكلة للضيافة",
+      "description": "فطاير سبانخ، جبنة، لحمة ومحمرة، مثالية للعزايم والسهرات.",
+      "priceFils": 7000,
+      "image": "assets/images/food/pastries.jpg",
+      "categoryId": "c-pastry",
+      "unitLabel": "20 قطعة",
+      "tags": [
+        "ضيافة",
+        "معجنات"
+      ],
+      "availableQty": 15,
+      "prepMinutes": 45,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-العدد-2-20 قطعة",
+          "title": "العدد",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-20 قطعة-0",
+              "name": "20 قطعة",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-40 قطعة-1",
+              "name": "40 قطعة",
+              "priceDelta": 6500
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 55,
+      "soldCount": 260,
+      "createdAt": "2026-09-30T12:09:44.044840"
+    },
+    {
+      "id": "p-11",
+      "businessId": "b-sitalkol",
+      "businessName": "معجنات ست الكل",
+      "name": "خبز بيتي بالسمسم",
+      "description": "رغيف خبز بيتي طري من طحين قمح بلدي مع سمسم محمّص.",
+      "priceFils": 1500,
+      "image": "assets/images/food/bread.jpg",
+      "categoryId": "c-pastry",
+      "unitLabel": "رغيف كبير",
+      "tags": [
+        "خبز"
+      ],
+      "availableQty": 30,
+      "prepMinutes": 25,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.6,
+      "reviewCount": 28,
+      "soldCount": 190,
+      "createdAt": "2026-10-01T12:09:44.044840"
+    },
+    {
+      "id": "p-12",
+      "businessId": "b-sitalkol",
+      "businessName": "معجنات ست الكل",
+      "name": "خبز قمح كامل",
+      "description": "خبز صحي من القمح الكامل والشوفان، بدون مواد حافظة.",
+      "priceFils": 2000,
+      "image": "assets/images/food/bread_wheat.jpg",
+      "categoryId": "c-healthy",
+      "unitLabel": "رغيف",
+      "tags": [
+        "خبز",
+        "صحي"
+      ],
+      "availableQty": 18,
+      "prepMinutes": 25,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.5,
+      "reviewCount": 19,
+      "soldCount": 110,
+      "createdAt": "2026-10-02T12:09:44.044840"
+    },
+    {
+      "id": "p-13",
+      "businessId": "b-sitalkol",
+      "businessName": "معجنات ست الكل",
+      "name": "بيتزا بيتية عالحطب",
+      "description": "عجينة رقيقة مع صلصة بندورة بيتية وجبنة موزاريلا وخضار طازة.",
+      "priceFils": 5500,
+      "image": "assets/images/food/pizza.jpg",
+      "categoryId": "c-pastry",
+      "unitLabel": "حجم وسط",
+      "tags": [
+        "بيتزا"
+      ],
+      "availableQty": 10,
+      "prepMinutes": 35,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-2-وسط",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-وسط-0",
+              "name": "وسط",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-كبير-1",
+              "name": "كبير",
+              "priceDelta": 2000
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 4.6,
+      "reviewCount": 33,
+      "soldCount": 140,
+      "createdAt": "2026-10-03T12:09:44.044840"
+    },
+    {
+      "id": "p-14",
+      "businessId": "b-lama",
+      "businessName": "حلويات بيت لمى",
+      "name": "بقلاوة بيتية بالفستق",
+      "description": "رقائق بقلاوة مدهونة بالسمنة البلدية ومحشية فستق حلبي، قطرها خفيف.",
+      "priceFils": 6000,
+      "image": "assets/images/food/baklava.jpg",
+      "categoryId": "c-sweets",
+      "unitLabel": "نص كيلو",
+      "tags": [
+        "حلويات شرقية",
+        "فستق"
+      ],
+      "availableQty": 16,
+      "prepMinutes": 30,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الوزن-2-نص كيلو",
+          "title": "الوزن",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-نص كيلو-0",
+              "name": "نص كيلو",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-كيلو-1",
+              "name": "كيلو",
+              "priceDelta": 5500
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 4.9,
+      "reviewCount": 98,
+      "soldCount": 350,
+      "createdAt": "2026-10-04T12:09:44.044840"
+    },
+    {
+      "id": "p-15",
+      "businessId": "b-lama",
+      "businessName": "حلويات بيت لمى",
+      "name": "مهلبية بالفراولة",
+      "description": "مهلبية ناعمة بماء الورد مع صوص فراولة طبيعي.",
+      "priceFils": 1500,
+      "image": "assets/images/food/muhallabia.jpg",
+      "categoryId": "c-sweets",
+      "unitLabel": "كاسة",
+      "tags": [
+        "حلويات"
+      ],
+      "availableQty": 20,
+      "prepMinutes": 20,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-العدد-2-كاسة",
+          "title": "العدد",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-كاسة-0",
+              "name": "كاسة",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-4 كاسات-1",
+              "name": "4 كاسات",
+              "priceDelta": 4000
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 45,
+      "soldCount": 300,
+      "createdAt": "2026-10-05T12:09:44.044840"
+    },
+    {
+      "id": "p-16",
+      "businessId": "b-lama",
+      "businessName": "حلويات بيت لمى",
+      "name": "كوكيز بالشوكولاتة",
+      "description": "كوكيز طري من جوا ومقرمش من برا مع قطع شوكولاتة بلجيكية.",
+      "priceFils": 4000,
+      "image": "assets/images/food/cookies.jpg",
+      "categoryId": "c-sweets",
+      "unitLabel": "علبة 12 حبة",
+      "tags": [
+        "حلويات غربية"
+      ],
+      "availableQty": 14,
+      "prepMinutes": 25,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 61,
+      "soldCount": 270,
+      "createdAt": "2026-10-06T12:09:44.044840"
+    },
+    {
+      "id": "p-17",
+      "businessId": "b-lama",
+      "businessName": "حلويات بيت لمى",
+      "name": "براونيز شوكولاتة",
+      "description": "براونيز غني بالشوكولاتة الداكنة، مثالي مع فنجان قهوة.",
+      "priceFils": 5000,
+      "image": "assets/images/food/brownies.jpg",
+      "categoryId": "c-sweets",
+      "unitLabel": "9 قطع",
+      "tags": [
+        "شوكولاتة"
+      ],
+      "availableQty": 10,
+      "prepMinutes": 30,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 39,
+      "soldCount": 200,
+      "createdAt": "2026-10-07T12:09:44.044840"
+    },
+    {
+      "id": "p-18",
+      "businessId": "b-lama",
+      "businessName": "حلويات بيت لمى",
+      "name": "تيراميسو بيتي",
+      "description": "طبقات بسكويت مغموس بالقهوة مع كريمة الماسكاربوني وكاكاو.",
+      "priceFils": 3500,
+      "image": "assets/images/food/tiramisu.jpg",
+      "categoryId": "c-sweets",
+      "unitLabel": "علبة فردية",
+      "tags": [
+        "حلويات غربية"
+      ],
+      "availableQty": 2,
+      "prepMinutes": 20,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 30,
+      "soldCount": 160,
+      "createdAt": "2026-10-08T12:09:44.044840"
+    },
+    {
+      "id": "p-19",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "كيكة شوكولاتة بالطبقات",
+      "description": "كيكة إسفنجية بالشوكولاتة مع كريمة غاناش، بتكفي 10-12 شخص.",
+      "priceFils": 18000,
+      "image": "assets/images/food/chocolate_cake.jpg",
+      "categoryId": "c-cakes",
+      "unitLabel": "كيكة كاملة",
+      "tags": [
+        "كيك",
+        "عيد ميلاد"
+      ],
+      "availableQty": 5,
+      "prepMinutes": 180,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-2-10-12 شخص",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-10-12 شخص-0",
+              "name": "10-12 شخص",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-20 شخص-1",
+              "name": "20 شخص",
+              "priceDelta": 12000
+            }
+          ]
+        }
+      ],
+      "addons": [
+        {
+          "id": "a-كتابة اسم عالكيكة",
+          "name": "كتابة اسم عالكيكة",
+          "price": 1000
+        },
+        {
+          "id": "a-شموع",
+          "name": "شموع",
+          "price": 500
+        }
+      ],
+      "rating": 4.9,
+      "reviewCount": 42,
+      "soldCount": 120,
+      "createdAt": "2026-10-09T12:09:44.044840"
+    },
+    {
+      "id": "p-20",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "كيكة التوت والكريمة",
+      "description": "كيكة فانيلا خفيفة مع كريمة طازة وتوت أسود وفراولة.",
+      "priceFils": 22000,
+      "image": "assets/images/food/berry_cake.jpg",
+      "categoryId": "c-cakes",
+      "unitLabel": "كيكة كاملة",
+      "tags": [
+        "كيك",
+        "فواكه"
+      ],
+      "availableQty": 4,
+      "prepMinutes": 180,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [
+        {
+          "id": "a-كتابة اسم عالكيكة",
+          "name": "كتابة اسم عالكيكة",
+          "price": 1000
+        }
+      ],
+      "rating": 4.9,
+      "reviewCount": 28,
+      "soldCount": 80,
+      "createdAt": "2026-10-10T12:09:44.044840"
+    },
+    {
+      "id": "p-21",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "كيكة فانيلا بالتوت الأحمر",
+      "description": "طبقات فانيلا وتوت أحمر طازة، خفيفة ومش كتير حلوة.",
+      "priceFils": 20000,
+      "image": "assets/images/food/raspberry_cake.jpg",
+      "categoryId": "c-cakes",
+      "unitLabel": "كيكة كاملة",
+      "tags": [
+        "كيك"
+      ],
+      "availableQty": 4,
+      "prepMinutes": 180,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 19,
+      "soldCount": 60,
+      "createdAt": "2026-10-11T12:09:44.044840"
+    },
+    {
+      "id": "p-22",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "كيكة مناسبات حسب الطلب",
+      "description": "صمم كيكتك: الطعم، الألوان والكتابة. اكتبلنا التفاصيل بالملاحظات.",
+      "priceFils": 30000,
+      "image": "assets/images/food/layer_cake.jpg",
+      "categoryId": "c-cakes",
+      "unitLabel": "كيكة",
+      "tags": [
+        "مناسبات"
+      ],
+      "availableQty": 3,
+      "prepMinutes": 1440,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الطعم-3-شوكولاتة",
+          "title": "الطعم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-شوكولاتة-0",
+              "name": "شوكولاتة",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-فانيلا-1",
+              "name": "فانيلا",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-ريد فيلفت-2",
+              "name": "ريد فيلفت",
+              "priceDelta": 3000
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 5.0,
+      "reviewCount": 14,
+      "soldCount": 40,
+      "createdAt": "2026-10-12T12:09:44.044840"
+    },
+    {
+      "id": "p-23",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "كب كيك مشكل",
+      "description": "كب كيك بنكهات مختلفة مع كريمة ملونة، حلو للحفلات.",
+      "priceFils": 6000,
+      "image": "assets/images/food/cupcakes.jpg",
+      "categoryId": "c-cakes",
+      "unitLabel": "6 حبات",
+      "tags": [
+        "كب كيك"
+      ],
+      "availableQty": 12,
+      "prepMinutes": 90,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 26,
+      "soldCount": 140,
+      "createdAt": "2026-10-13T12:09:44.044840"
+    },
+    {
+      "id": "p-24",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "كب كيك أعياد ميلاد",
+      "description": "كب كيك فانيلا مع كريمة وردية وسبرنكلز ملونة.",
+      "priceFils": 7000,
+      "image": "assets/images/food/birthday_cupcake.jpg",
+      "categoryId": "c-cakes",
+      "unitLabel": "6 حبات",
+      "tags": [
+        "عيد ميلاد"
+      ],
+      "availableQty": 10,
+      "prepMinutes": 90,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 18,
+      "soldCount": 90,
+      "createdAt": "2026-10-14T12:09:44.044840"
+    },
+    {
+      "id": "p-25",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "دونات بيتي",
+      "description": "دونات طري مغطى بالشوكولاتة والسبرنكلز.",
+      "priceFils": 5000,
+      "image": "assets/images/food/donuts.jpg",
+      "categoryId": "c-sweets",
+      "unitLabel": "6 حبات",
+      "tags": [
+        "حلويات غربية"
+      ],
+      "availableQty": 15,
+      "prepMinutes": 60,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.6,
+      "reviewCount": 22,
+      "soldCount": 130,
+      "createdAt": "2026-10-15T12:09:44.044840"
+    },
+    {
+      "id": "p-26",
+      "businessId": "b-sara",
+      "businessName": "كيكات سارة",
+      "name": "تارت الشوكولاتة",
+      "description": "تارت بالشوكولاتة الداكنة مع تين طازة وفستق.",
+      "priceFils": 15000,
+      "image": "assets/images/food/chocolate_tart.jpg",
+      "categoryId": "c-cakes",
+      "unitLabel": "تارت كبير",
+      "tags": [
+        "شوكولاتة"
+      ],
+      "availableQty": 3,
+      "prepMinutes": 180,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 11,
+      "soldCount": 35,
+      "createdAt": "2026-10-16T12:09:44.044840"
+    },
+    {
+      "id": "p-27",
+      "businessId": "b-reem",
+      "businessName": "مطبخ ريم الصحي",
+      "name": "سلطة الخضار والفواكه",
+      "description": "خس، سبانخ، فراولة، جبنة فيتا ومكسرات مع صوص الرمان.",
+      "priceFils": 3500,
+      "image": "assets/images/food/salad.jpg",
+      "categoryId": "c-healthy",
+      "unitLabel": "بول",
+      "tags": [
+        "صحي",
+        "سلطة"
+      ],
+      "availableQty": 20,
+      "prepMinutes": 15,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [
+        {
+          "id": "a-صدر دجاج مشوي",
+          "name": "صدر دجاج مشوي",
+          "price": 1500
+        }
+      ],
+      "rating": 4.6,
+      "reviewCount": 25,
+      "soldCount": 160,
+      "createdAt": "2026-10-17T12:09:44.044840"
+    },
+    {
+      "id": "p-28",
+      "businessId": "b-reem",
+      "businessName": "مطبخ ريم الصحي",
+      "name": "بول كينوا وخضار مشوية",
+      "description": "كينوا مع خضار مشوية وحمص وأفوكادو وصوص طحينة خفيف.",
+      "priceFils": 5000,
+      "image": "assets/images/food/quinoa.jpg",
+      "categoryId": "c-healthy",
+      "unitLabel": "بول",
+      "tags": [
+        "صحي",
+        "نباتي"
+      ],
+      "availableQty": 15,
+      "prepMinutes": 20,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 31,
+      "soldCount": 150,
+      "createdAt": "2026-10-18T12:09:44.044840"
+    },
+    {
+      "id": "p-29",
+      "businessId": "b-reem",
+      "businessName": "مطبخ ريم الصحي",
+      "name": "بول دجاج وبيض",
+      "description": "صدر دجاج مشوي، بيض مسلوق، أفوكادو، ملفوف وخضار طازة. 520 سعرة تقريباً.",
+      "priceFils": 5500,
+      "image": "assets/images/food/chicken_bowl.jpg",
+      "categoryId": "c-healthy",
+      "unitLabel": "بول",
+      "tags": [
+        "صحي",
+        "بروتين"
+      ],
+      "availableQty": 12,
+      "prepMinutes": 20,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 27,
+      "soldCount": 140,
+      "createdAt": "2026-10-19T12:09:44.044840"
+    },
+    {
+      "id": "p-30",
+      "businessId": "b-reem",
+      "businessName": "مطبخ ريم الصحي",
+      "name": "بول نباتي ملون",
+      "description": "خضار طازة، حمص، أفوكادو وبذور، مع صوص ليمون وزيت زيتون.",
+      "priceFils": 4500,
+      "image": "assets/images/food/healthy_bowl.jpg",
+      "categoryId": "c-healthy",
+      "unitLabel": "بول",
+      "tags": [
+        "نباتي"
+      ],
+      "availableQty": 14,
+      "prepMinutes": 15,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.5,
+      "reviewCount": 16,
+      "soldCount": 90,
+      "createdAt": "2026-10-20T12:09:44.044840"
+    },
+    {
+      "id": "p-31",
+      "businessId": "b-reem",
+      "businessName": "مطبخ ريم الصحي",
+      "name": "بان كيك شوفان بالعسل",
+      "description": "بان كيك صحي من الشوفان والموز، مع عسل بلدي وفواكه.",
+      "priceFils": 4000,
+      "image": "assets/images/food/pancakes.jpg",
+      "categoryId": "c-healthy",
+      "unitLabel": "5 حبات",
+      "tags": [
+        "فطور",
+        "صحي"
+      ],
+      "availableQty": 10,
+      "prepMinutes": 20,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.6,
+      "reviewCount": 20,
+      "soldCount": 100,
+      "createdAt": "2026-10-21T12:09:44.044840"
+    },
+    {
+      "id": "p-32",
+      "businessId": "b-mouneh",
+      "businessName": "مونة الدار",
+      "name": "زيت زيتون بلدي - عجلون",
+      "description": "زيت زيتون بكر من قطفة هالسنة، معصور على البارد بمعاصر عجلون.",
+      "priceFils": 22000,
+      "image": "assets/images/food/olive_oil.jpg",
+      "categoryId": "c-mouneh",
+      "unitLabel": "غالون 4 لتر",
+      "tags": [
+        "زيت",
+        "بلدي"
+      ],
+      "availableQty": 30,
+      "prepMinutes": 30,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الحجم-2-4 لتر",
+          "title": "الحجم",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-4 لتر-0",
+              "name": "4 لتر",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-تنكة 16 لتر-1",
+              "name": "تنكة 16 لتر",
+              "priceDelta": 60000
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 4.9,
+      "reviewCount": 64,
+      "soldCount": 300,
+      "createdAt": "2026-10-22T12:09:44.044840"
+    },
+    {
+      "id": "p-33",
+      "businessId": "b-mouneh",
+      "businessName": "مونة الدار",
+      "name": "سلة مونة الدار",
+      "description": "زعتر بلدي، لبنة مكعزلة بالزيت، مكدوس، زيتون أخضر ومربى. هدية حلوة للأهل.",
+      "priceFils": 15000,
+      "image": "assets/images/food/pantry.jpg",
+      "categoryId": "c-mouneh",
+      "unitLabel": "سلة",
+      "tags": [
+        "مونة",
+        "هدايا"
+      ],
+      "availableQty": 8,
+      "prepMinutes": 60,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 33,
+      "soldCount": 120,
+      "createdAt": "2026-10-23T12:09:44.044840"
+    },
+    {
+      "id": "p-34",
+      "businessId": "b-mouneh",
+      "businessName": "مونة الدار",
+      "name": "مربى حمضيات بيتي",
+      "description": "مربى برتقال وكلمنتينا بقشرها، مطبوخ عالنار الهادية.",
+      "priceFils": 3000,
+      "image": "assets/images/food/citrus.jpg",
+      "categoryId": "c-mouneh",
+      "unitLabel": "مرطبان 500 غم",
+      "tags": [
+        "مربى"
+      ],
+      "availableQty": 25,
+      "prepMinutes": 20,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 21,
+      "soldCount": 140,
+      "createdAt": "2026-10-24T12:09:44.044840"
+    },
+    {
+      "id": "p-35",
+      "businessId": "b-fatima",
+      "businessName": "مطبخ الحجة فاطمة",
+      "name": "شيشبرك باللبن",
+      "description": "عجينة رقيقة محشية لحمة مفرومة، مطبوخة باللبن مع تقلية الثوم والكزبرة.",
+      "priceFils": 5000,
+      "image": "assets/images/food/shishbarak.jpg",
+      "categoryId": "c-popular",
+      "unitLabel": "صحن",
+      "tags": [
+        "شعبي",
+        "لبن"
+      ],
+      "availableQty": 10,
+      "prepMinutes": 70,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.9,
+      "reviewCount": 110,
+      "soldCount": 420,
+      "createdAt": "2026-10-25T12:09:44.044840"
+    },
+    {
+      "id": "p-36",
+      "businessId": "b-fatima",
+      "businessName": "مطبخ الحجة فاطمة",
+      "name": "سمبوسك لحمة مقلي",
+      "description": "سمبوسك محشي لحمة وبصل وصنوبر، مقرمش ومثالي لرمضان والعزايم.",
+      "priceFils": 4000,
+      "image": "assets/images/food/sambousek.jpg",
+      "categoryId": "c-popular",
+      "unitLabel": "دزينة",
+      "tags": [
+        "شعبي"
+      ],
+      "availableQty": 20,
+      "prepMinutes": 40,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-التحضير-2-مقلي",
+          "title": "التحضير",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-مقلي-0",
+              "name": "مقلي",
+              "priceDelta": 0
+            },
+            {
+              "id": "ch-مجمّد للقلي بالبيت-1",
+              "name": "مجمّد للقلي بالبيت",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ],
+      "addons": [],
+      "rating": 4.7,
+      "reviewCount": 66,
+      "soldCount": 300,
+      "createdAt": "2026-10-26T12:09:44.044840"
+    },
+    {
+      "id": "p-37",
+      "businessId": "b-fatima",
+      "businessName": "مطبخ الحجة فاطمة",
+      "name": "فطور بيتي متكامل",
+      "description": "بيض، حمص، فول، لبنة، زيتون، خضرة وخبز طابون. فطور الجمعة متل ما لازم.",
+      "priceFils": 6000,
+      "image": "assets/images/food/breakfast.jpg",
+      "categoryId": "c-popular",
+      "unitLabel": "لشخصين",
+      "tags": [
+        "فطور"
+      ],
+      "availableQty": 8,
+      "prepMinutes": 30,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.8,
+      "reviewCount": 40,
+      "soldCount": 210,
+      "createdAt": "2026-10-27T12:09:44.044840"
+    },
+    {
+      "id": "p-38",
+      "businessId": "b-abuabed",
+      "businessName": "مشاوي أبو العبد البيتية",
+      "name": "مشاوي مشكلة عالفحم",
+      "description": "كباب، شيش طاووق وأوصال لحمة مع خبز وبصل وبندورة مشوية.",
+      "priceFils": 12000,
+      "image": "assets/images/food/mixed_grill.jpg",
+      "categoryId": "c-home",
+      "unitLabel": "كيلو",
+      "tags": [
+        "مشاوي"
+      ],
+      "availableQty": 10,
+      "prepMinutes": 45,
+      "isAvailable": true,
+      "optionGroups": [
+        {
+          "id": "g-الوزن-2-نص كيلو",
+          "title": "الوزن",
+          "required": true,
+          "choices": [
+            {
+              "id": "ch-نص كيلو-0",
+              "name": "نص كيلو",
+              "priceDelta": -5500
+            },
+            {
+              "id": "ch-كيلو-1",
+              "name": "كيلو",
+              "priceDelta": 0
+            }
+          ]
+        }
+      ],
+      "addons": [
+        {
+          "id": "a-ثومية",
+          "name": "ثومية",
+          "price": 500
+        },
+        {
+          "id": "a-حمص",
+          "name": "حمص",
+          "price": 1000
+        },
+        {
+          "id": "a-متبل",
+          "name": "متبل",
+          "price": 1000
+        }
+      ],
+      "rating": 4.6,
+      "reviewCount": 48,
+      "soldCount": 200,
+      "createdAt": "2026-10-28T12:09:44.044840"
+    },
+    {
+      "id": "p-39",
+      "businessId": "b-abuabed",
+      "businessName": "مشاوي أبو العبد البيتية",
+      "name": "شيش طاووق",
+      "description": "صدر دجاج متبل باللبن والبهارات، مشوي عالفحم مع ثومية وبطاطا.",
+      "priceFils": 6000,
+      "image": "assets/images/food/shish_tawook.jpg",
+      "categoryId": "c-home",
+      "unitLabel": "4 أسياخ",
+      "tags": [
+        "مشاوي",
+        "دجاج"
+      ],
+      "availableQty": 18,
+      "prepMinutes": 35,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [
+        {
+          "id": "a-ثومية زيادة",
+          "name": "ثومية زيادة",
+          "price": 500
+        }
+      ],
+      "rating": 4.5,
+      "reviewCount": 36,
+      "soldCount": 230,
+      "createdAt": "2026-10-29T12:09:44.044840"
+    },
+    {
+      "id": "p-40",
+      "businessId": "b-abuabed",
+      "businessName": "مشاوي أبو العبد البيتية",
+      "name": "ستيك لحمة مع سلطة",
+      "description": "شرائح لحمة بلدية مشوية مع سلطة خضرا ومكسرات.",
+      "priceFils": 8000,
+      "image": "assets/images/food/steak_salad.jpg",
+      "categoryId": "c-healthy",
+      "unitLabel": "صحن",
+      "tags": [
+        "لحمة",
+        "صحي"
+      ],
+      "availableQty": 6,
+      "prepMinutes": 30,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 4.4,
+      "reviewCount": 12,
+      "soldCount": 60,
+      "createdAt": "2026-10-30T12:09:44.044840"
+    },
+    {
+      "id": "p-41",
+      "businessId": "b-teta",
+      "businessName": "معمول تيتا",
+      "name": "معمول تمر وجوز",
+      "description": "معمول بالسميد والسمنة البلدية، محشي تمر وجوز.",
+      "priceFils": 8000,
+      "image": "assets/images/food/cookies.jpg",
+      "categoryId": "c-sweets",
+      "unitLabel": "كيلو",
+      "tags": [],
+      "availableQty": 10,
+      "prepMinutes": 45,
+      "isAvailable": true,
+      "optionGroups": [],
+      "addons": [],
+      "rating": 0.0,
+      "reviewCount": 0,
+      "soldCount": 0,
+      "createdAt": "2026-10-31T12:09:44.044840"
+    }
+  ],
+  "promotions": [
+    {
+      "id": "promo-1",
+      "code": "AHLA10",
+      "title": "أهلا فيك بهوم بايت!",
+      "subtitle": "خصم 10٪ على طلبك باستخدام كود AHLA10",
+      "image": "assets/images/food/platter.jpg",
+      "type": "percent",
+      "value": 10,
+      "minSubtotalFils": 5000,
+      "maxDiscountFils": 3000,
+      "active": true,
+      "businessId": null,
+      "categoryId": null
+    },
+    {
+      "id": "promo-2",
+      "code": "MANSAF2",
+      "title": "عزومة الجمعة عنا",
+      "subtitle": "دينارين خصم على المناسف فوق 12 دينار",
+      "image": "assets/images/food/mansaf.jpg",
+      "type": "fixed",
+      "value": 2000,
+      "minSubtotalFils": 12000,
+      "maxDiscountFils": null,
+      "active": true,
+      "businessId": null,
+      "categoryId": "c-mansaf"
+    },
+    {
+      "id": "promo-3",
+      "code": "HELWE",
+      "title": "حلّي تمّك",
+      "subtitle": "توصيل مجاني للحلويات فوق 8 دنانير",
+      "image": "assets/images/food/baklava.jpg",
+      "type": "freeDelivery",
+      "value": 0,
+      "minSubtotalFils": 8000,
+      "maxDiscountFils": null,
+      "active": true,
+      "businessId": null,
+      "categoryId": "c-sweets"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r-1",
+      "orderId": "seed",
+      "businessId": "b-umkhaled",
+      "productIds": [
+        "p-1"
+      ],
+      "customerId": "seed-customer-1",
+      "customerName": "أبو يزن",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-11-20T18:09:44.044840"
+    },
+    {
+      "id": "r-2",
+      "orderId": "seed",
+      "businessId": "b-umkhaled",
+      "productIds": [
+        "p-5"
+      ],
+      "customerId": "seed-customer-2",
+      "customerName": "دانة",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-01T18:09:44.044840"
+    },
+    {
+      "id": "r-3",
+      "orderId": "seed",
+      "businessId": "b-umkhaled",
+      "productIds": [
+        "p-3"
+      ],
+      "customerId": "seed-customer-3",
+      "customerName": "محمد ع.",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-11-27T01:09:44.044840"
+    },
+    {
+      "id": "r-4",
+      "orderId": "seed",
+      "businessId": "b-umkhaled",
+      "productIds": [
+        "p-1"
+      ],
+      "customerId": "seed-customer-4",
+      "customerName": "سلمى",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-04T22:09:44.044840"
+    },
+    {
+      "id": "r-5",
+      "orderId": "seed",
+      "businessId": "b-umahmad",
+      "productIds": [
+        "p-6"
+      ],
+      "customerId": "seed-customer-5",
+      "customerName": "عمر الحسن",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-09T23:09:44.044840"
+    },
+    {
+      "id": "r-6",
+      "orderId": "seed",
+      "businessId": "b-umahmad",
+      "productIds": [
+        "p-8"
+      ],
+      "customerId": "seed-customer-6",
+      "customerName": "ليث",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-23T08:09:44.044840"
+    },
+    {
+      "id": "r-7",
+      "orderId": "seed",
+      "businessId": "b-umahmad",
+      "productIds": [
+        "p-6"
+      ],
+      "customerId": "seed-customer-7",
+      "customerName": "هبة خ.",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-01T04:09:44.044840"
+    },
+    {
+      "id": "r-8",
+      "orderId": "seed",
+      "businessId": "b-umahmad",
+      "productIds": [
+        "p-8"
+      ],
+      "customerId": "seed-customer-8",
+      "customerName": "نور",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-11-22T23:09:44.044840"
+    },
+    {
+      "id": "r-9",
+      "orderId": "seed",
+      "businessId": "b-sitalkol",
+      "productIds": [
+        "p-11"
+      ],
+      "customerId": "seed-customer-9",
+      "customerName": "أم سيف",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-23T20:09:44.044840"
+    },
+    {
+      "id": "r-10",
+      "orderId": "seed",
+      "businessId": "b-sitalkol",
+      "productIds": [
+        "p-10"
+      ],
+      "customerId": "seed-customer-10",
+      "customerName": "رنا م.",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-19T06:09:44.044840"
+    },
+    {
+      "id": "r-11",
+      "orderId": "seed",
+      "businessId": "b-sitalkol",
+      "productIds": [
+        "p-10"
+      ],
+      "customerId": "seed-customer-11",
+      "customerName": "أبو يزن",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-02T06:09:44.044840"
+    },
+    {
+      "id": "r-12",
+      "orderId": "seed",
+      "businessId": "b-sitalkol",
+      "productIds": [
+        "p-11"
+      ],
+      "customerId": "seed-customer-12",
+      "customerName": "دانة",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-19T21:09:44.044840"
+    },
+    {
+      "id": "r-13",
+      "orderId": "seed",
+      "businessId": "b-lama",
+      "productIds": [
+        "p-16"
+      ],
+      "customerId": "seed-customer-13",
+      "customerName": "محمد ع.",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-16T02:09:44.044840"
+    },
+    {
+      "id": "r-14",
+      "orderId": "seed",
+      "businessId": "b-lama",
+      "productIds": [
+        "p-18"
+      ],
+      "customerId": "seed-customer-14",
+      "customerName": "سلمى",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-05T10:09:44.044840"
+    },
+    {
+      "id": "r-15",
+      "orderId": "seed",
+      "businessId": "b-lama",
+      "productIds": [
+        "p-17"
+      ],
+      "customerId": "seed-customer-15",
+      "customerName": "عمر الحسن",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-11-20T12:09:44.044840"
+    },
+    {
+      "id": "r-16",
+      "orderId": "seed",
+      "businessId": "b-lama",
+      "productIds": [
+        "p-16"
+      ],
+      "customerId": "seed-customer-16",
+      "customerName": "ليث",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-21T05:09:44.044840"
+    },
+    {
+      "id": "r-17",
+      "orderId": "seed",
+      "businessId": "b-sara",
+      "productIds": [
+        "p-24"
+      ],
+      "customerId": "seed-customer-17",
+      "customerName": "هبة خ.",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-15T05:09:44.044840"
+    },
+    {
+      "id": "r-18",
+      "orderId": "seed",
+      "businessId": "b-sara",
+      "productIds": [
+        "p-19"
+      ],
+      "customerId": "seed-customer-18",
+      "customerName": "نور",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-11-19T05:09:44.044840"
+    },
+    {
+      "id": "r-19",
+      "orderId": "seed",
+      "businessId": "b-sara",
+      "productIds": [
+        "p-22"
+      ],
+      "customerId": "seed-customer-19",
+      "customerName": "أم سيف",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-02T23:09:44.044840"
+    },
+    {
+      "id": "r-20",
+      "orderId": "seed",
+      "businessId": "b-sara",
+      "productIds": [
+        "p-19"
+      ],
+      "customerId": "seed-customer-20",
+      "customerName": "رنا م.",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-11-27T20:09:44.044840"
+    },
+    {
+      "id": "r-21",
+      "orderId": "seed",
+      "businessId": "b-reem",
+      "productIds": [
+        "p-27"
+      ],
+      "customerId": "seed-customer-21",
+      "customerName": "أبو يزن",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-14T21:09:44.044840"
+    },
+    {
+      "id": "r-22",
+      "orderId": "seed",
+      "businessId": "b-reem",
+      "productIds": [
+        "p-29"
+      ],
+      "customerId": "seed-customer-22",
+      "customerName": "دانة",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-25T12:09:44.044840"
+    },
+    {
+      "id": "r-23",
+      "orderId": "seed",
+      "businessId": "b-reem",
+      "productIds": [
+        "p-29"
+      ],
+      "customerId": "seed-customer-23",
+      "customerName": "محمد ع.",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-18T23:09:44.044840"
+    },
+    {
+      "id": "r-24",
+      "orderId": "seed",
+      "businessId": "b-reem",
+      "productIds": [
+        "p-29"
+      ],
+      "customerId": "seed-customer-24",
+      "customerName": "سلمى",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-16T17:09:44.044840"
+    },
+    {
+      "id": "r-25",
+      "orderId": "seed",
+      "businessId": "b-mouneh",
+      "productIds": [
+        "p-34"
+      ],
+      "customerId": "seed-customer-25",
+      "customerName": "عمر الحسن",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-11-21T04:09:44.044840"
+    },
+    {
+      "id": "r-26",
+      "orderId": "seed",
+      "businessId": "b-mouneh",
+      "productIds": [
+        "p-33"
+      ],
+      "customerId": "seed-customer-26",
+      "customerName": "ليث",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-11-27T09:09:44.044840"
+    },
+    {
+      "id": "r-27",
+      "orderId": "seed",
+      "businessId": "b-mouneh",
+      "productIds": [
+        "p-33"
+      ],
+      "customerId": "seed-customer-27",
+      "customerName": "هبة خ.",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-23T11:09:44.044840"
+    },
+    {
+      "id": "r-28",
+      "orderId": "seed",
+      "businessId": "b-mouneh",
+      "productIds": [
+        "p-33"
+      ],
+      "customerId": "seed-customer-28",
+      "customerName": "نور",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-05T06:09:44.044840"
+    },
+    {
+      "id": "r-29",
+      "orderId": "seed",
+      "businessId": "b-fatima",
+      "productIds": [
+        "p-36"
+      ],
+      "customerId": "seed-customer-29",
+      "customerName": "أم سيف",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-23T20:09:44.044840"
+    },
+    {
+      "id": "r-30",
+      "orderId": "seed",
+      "businessId": "b-fatima",
+      "productIds": [
+        "p-35"
+      ],
+      "customerId": "seed-customer-30",
+      "customerName": "رنا م.",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-11-28T07:09:44.044840"
+    },
+    {
+      "id": "r-31",
+      "orderId": "seed",
+      "businessId": "b-fatima",
+      "productIds": [
+        "p-36"
+      ],
+      "customerId": "seed-customer-31",
+      "customerName": "أبو يزن",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-11-25T17:09:44.044840"
+    },
+    {
+      "id": "r-32",
+      "orderId": "seed",
+      "businessId": "b-fatima",
+      "productIds": [
+        "p-37"
+      ],
+      "customerId": "seed-customer-32",
+      "customerName": "دانة",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-12-08T19:09:44.044840"
+    },
+    {
+      "id": "r-33",
+      "orderId": "seed",
+      "businessId": "b-abuabed",
+      "productIds": [
+        "p-40"
+      ],
+      "customerId": "seed-customer-33",
+      "customerName": "محمد ع.",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-11-20T23:09:44.044840"
+    },
+    {
+      "id": "r-34",
+      "orderId": "seed",
+      "businessId": "b-abuabed",
+      "productIds": [
+        "p-39"
+      ],
+      "customerId": "seed-customer-34",
+      "customerName": "سلمى",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-13T11:09:44.044840"
+    },
+    {
+      "id": "r-35",
+      "orderId": "seed",
+      "businessId": "b-abuabed",
+      "productIds": [
+        "p-40"
+      ],
+      "customerId": "seed-customer-35",
+      "customerName": "عمر الحسن",
+      "rating": 5,
+      "comment": "نظافة وترتيب وطعم بيجنن، أكيد رح أرجع أطلب",
+      "createdAt": "2026-11-27T03:09:44.044840"
+    },
+    {
+      "id": "r-36",
+      "orderId": "seed",
+      "businessId": "b-abuabed",
+      "productIds": [
+        "p-38"
+      ],
+      "customerId": "seed-customer-36",
+      "customerName": "ليث",
+      "rating": 5,
+      "comment": "التغليف كتير مرتب وكل شي واصل بوقته",
+      "createdAt": "2026-12-16T10:09:44.044840"
+    }
+  ],
+  "settings": {
+    "platform": {
+      "defaultDeliveryFeeFils": 1500,
+      "freeDeliveryOverFils": null
+    }
+  }
+}
